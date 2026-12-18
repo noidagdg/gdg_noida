@@ -42,128 +42,148 @@ export const dataAndAiNexus80: EventsCatalog["data-and-ai-nexus-8-0"] = {
     "agenda": {
       "heading": "Agenda",
       "tracks": [
-        //{
-        //  "id": "main-track",
-        //  "name": "Agenda",
-        //  "color": "#4285F4",
-        //  "sessions": [
-        //    {
-        //      "id": 1,
-        //      "startTime": "9:30",
-        //      "endTime": "10:30",
-        //      "title": "Entry/Registrations Starts",
-        //      "description": "",
-        //      "speakers": []
-        //    },
-        //    {
-        //      "id": 2,
-        //      "startTime": "10:30",
-        //      "endTime": "10:45",
-        //      "title": "Opening Keynote",
-        //      "description": "",
-        //      "speakers": []
-        //    },
-        //    {
-        //      "id": 3,
-        //      "startTime": "10:50",
-        //      "endTime": "11:15",
-        //      "title": "From Agents to Systems: Building Real-World Agentic AI with Event-Driven Platforms",
-        //      "description": "",
-        //      "speakers": [
-        //        {
-        //          "name":"Giri Venkatesan",
-        //          "designation":"Principal Developer Advocate & Architect",
-        //        }
-        //      ]
-        //    },
-        //    {
-        //      "id": 4,
-        //      "startTime": "11:20",
-        //      "endTime": "11:40",
-        //      "title": "Build, Text, Create: AI for Beginners",
-        //      "description": "",
-        //      "speakers": [
-        //        {
-        //          "name": "Shivangini Sarmah Kashyap",
-        //          "designation": "AI Creative Specialist",
-        //          "avatar": "",
-        //          "company": ""
-        //        }
-        //      ]
-        //    },
-        //    {
-        //      "id": 5,
-        //      "startTime": "11:45",
-        //      "endTime": "13:10",
-        //      "title": "Solace Agent Mesh: Wiring UP Real-World Agentic AI",
-        //      "description": "",
-        //      "speakers": [
-        //        {
-        //          "name": "Giri Venkatesan",
-        //          "designation": "Principal Developer Advocate & Architect",
-        //        }
-        //      ]
-        //    },
-        //    {
-        //      "id": 6,
-        //      "startTime": "13:10",
-        //      "endTime": "13:50",
-        //      "title": "LUNCH",
-        //      "description": "",
-        //      "speakers": []
-        //    },
-        //    {
-        //      "id": 7,
-        //      "startTime": "13:55",
-        //      "endTime": "14:15",
-        //      "title": "Fun Acitivity & Networking",
-        //      "description": "",
-        //      "speakers": []
-        //    },
-        //    {
-        //      "id": 8,
-        //      "startTime": "14:20",
-        //      "endTime": "14:50",
-        //      "title": "From Code to Robot: Build Physical AI Agents Live",
-        //      "description": "",
-        //      "speakers": [
-        //        {
-        //          "name": "Khushi Sharma",
-        //          "designation": "Senior Software Engineer",
-        //        }
-        //      ]
-        //    },
-        //    {
-        //      "id": 9,
-        //      "startTime": "14:55",
-        //      "endTime": "15:20",
-        //      "title": "Tracing Agent Decisions unsing Graph Eval and Neo4j",
-        //      "description": "",
-        //      "speakers": [
-        //        {
-        //          "name":"Ashok Vishwakarma",
-        //          "designation":"CTO at Implusive Web",
-        //        }
-        //      ]
-        //    },
-        //    {
-        //      "id": 10,
-        //      "startTime": "15:25",
-        //      "endTime": "15:45",
-        //      "title": "A Quick dive into Master's Union programmes",
-        //      "description": "",
-        //      "speakers": []
-        //    },
-        //    {
-        //      "id": 11,
-        //      "startTime": "16:00",
-        //      "endTime": "16:30",
-        //      "title": "Ending Keynote",
-        //      "description": "",
-        //      "speakers": []
-        //    }
-        //  ]
-        //}
+        {
+          "id": "main-track",
+          "name": "Agenda",
+          "color": "#4285F4",
+          "sessions": [
+            {
+              "id": 1,
+              "startTime": "10:00",
+              "endTime": "10:30",
+              "title": "Registrations",
+              "description": "",
+              "speakers": []
+            },
+            {
+              "id": 2,
+              "startTime": "10:30",
+              "endTime": "11:00",
+              "title": "Opening Keynote",
+              "description": "",
+              "speakers": []
+            },
+            {
+              "id": 3,
+              "startTime": "11:00",
+              "endTime": "12:00",
+              "title": "Building Autonomous AI Agents with ADK",
+              "description": "",
+              "speakers": [
+                {
+                  "name":"Yatin Batra",
+                  "designation":"Software Engineer II",
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "startTime": "12:00",
+              "endTime": "12:20",
+              "title": "Activity",
+              "description": "",
+              "speakers": [
+              ]
+            },
+            {
+              "id": 5,
+              "startTime": "12:20",
+              "endTime": "12:40",
+              "title": "Scaling Open Models for your workload from zero to one",
+              "description": "",
+              "speakers": [
+                {
+                  "name": "Vipul Gupta",
+                  "designation": "Senior Product Engineer | 1x Founder",
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "startTime": "12:40",
+              "endTime": "13:00",
+              "title": "Illusion of Control: Psychology of Humans & AI Agents",
+              "description": "",
+              "speakers": [
+                {
+                  "name":"Drishya Duggal",
+                  "designation":"AI Psychologist and Cyberpsychology Evangelist",
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "startTime": "13:00",
+              "endTime": "14:00",
+              "title": "Lunch",
+              "description": "",
+              "speakers": []
+            },
+            {
+              "id": 8,
+              "startTime": "14:00",
+              "endTime": "14:20",
+              "title": "Networking",
+              "description": "",
+              "speakers": []
+            },
+            {
+              "id": 9,
+              "startTime": "14:20",
+              "endTime": "14:40",
+              "title": "Open Source Discussion",
+              "description": "",
+              "speakers": []
+            },
+            {
+              "id": 10,
+              "startTime": "14:40",
+              "endTime": "15:00",
+              "title": "AI Hallucinations & the Future of Trust",
+              "description": "",
+              "speakers": [
+                {
+                  "name":"Avinash Kumar Jha",
+                  "designation":"AI Researcher | Core Team@GDG Noida",
+                }
+              ]
+            },
+            {
+              "id": 11,
+              "startTime": "15:00",
+              "endTime": "15:20",
+              "title": "Secure AI: The Essence of Confidential Computing",
+              "description": "",
+              "speakers": [
+                {
+                  "name":"Aditya Pratap",
+                  "designation":"Aspiring Data Scientist | Corporate Trainer | Core Team@GDG Noida",
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "startTime": "15:20",
+              "endTime": "15:40",
+              "title": "Building JARVIS: Real-Time 3D WebGL Telemetry with Custom Local AI Brains",
+              "description": "",
+              "speakers": [
+                {
+                  "name":"Aakash Kumar",
+                  "designation":"Web Developer",
+                }
+              ]
+            },
+            {
+              "id": 13,
+              "startTime": "15:40",
+              "endTime": "16:00",
+              "title": "Closing Keynote",
+              "description": "",
+              "speakers": [] 
+            }
+          ]
+        }
       ]
     },
     "gallery": {
